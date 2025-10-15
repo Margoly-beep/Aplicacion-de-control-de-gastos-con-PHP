@@ -1,0 +1,7 @@
+proyecto gestion gastos
+user 1. hola@configuroweb.com   
+password: 1234abcd..
+2. hola@configuroweb.com
+password: admin123
+3. jd@gmail.com	
+password:jd123
